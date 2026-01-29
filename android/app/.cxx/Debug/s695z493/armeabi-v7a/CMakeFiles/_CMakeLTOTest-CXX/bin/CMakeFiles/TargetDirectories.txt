@@ -1,0 +1,4 @@
+/Users/sunil/Desktop/RSalonesPartner/android/app/.cxx/Debug/s695z493/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/sunil/Desktop/RSalonesPartner/android/app/.cxx/Debug/s695z493/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/sunil/Desktop/RSalonesPartner/android/app/.cxx/Debug/s695z493/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/sunil/Desktop/RSalonesPartner/android/app/.cxx/Debug/s695z493/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
